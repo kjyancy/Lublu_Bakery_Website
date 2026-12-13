@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sigmar&display=swap');
 /* HOME PAGE CUSTOM CSS */
 
   /* Navigation Bar */
@@ -14,11 +13,11 @@
 .nav-link:hover {
   color: #9c7da4;
 }
-/* Hero Section */
+  /* Hero Section */
 #hero {
   border: 2px solid #412c49;
 }
-/* Default: Mobile size */
+      /* Default: Mobile size */
 .hero-card-text {
   font-family: "figtree";
   font-size: 20px;
@@ -32,8 +31,11 @@
   padding:0px;
 }
 #hero-btn{
-  font-family: "figtree";
   font-size: 25px;
+}
+#hero-btn{
+  font-family: "figtree";
+  font-size: 15px;
   background-color: #412c49;
   margin-top:10px;
   }
@@ -42,8 +44,7 @@
   color: #412c49;
   font-weight:bold;
 }
-
-/* Desktop screens (768px and wider) */
+      /* Desktop screens (768px and wider) */
 @media (min-width: 768px) {
  .hero-card-text {
   font-size: 35px;
@@ -56,6 +57,9 @@
   font-size: 100px;
 }
 
+#hero-btn{
+  font-size: 25px;
+}
 #hero-btn{
   font-family: "figtree";
   font-size: 20px;
@@ -104,7 +108,6 @@ body {
   color: #412c49;
   font-weight:bold;
 }
-
 /*featured items section*/
 .featured {
   padding: 10px;
@@ -115,31 +118,37 @@ body {
 .heading {
   font-family: "archivo black";
   color: #412c49;
-  font-size:50px;
+  font-size:40px;
+  font-weight:900;
   display:flex;
   justify-content:center;
   margin: 25px;
 }
 .custom-card-outline {
-  outline: 2px solid #412c49;
+  outline: transparent;
+  border: 0;
 }
 .card-body {
-  background-color: #9c7da4;
+  background-color: #e2cee8;
   margin:5px;
   padding:10px;
+  border:0;
+  border:transparent;
+  outline:transparent;
 }
 .custom-img-outline {
-  outline: 2px solid #412c49;
+  outline: transparent;
 }
 
 .card-title {
   font-family: "FIGTREE";
-  color: white;
+  color: #412c49;
   margin-top: 20px;
+  outline: transparent;
 }
 #menu-btn{
   font-family: "figtree";
-  font-size: 18px;
+  font-size: 20px;
   background-color: #412c49;
   margin: 20px;
   }
@@ -153,7 +162,6 @@ body {
   display:flex;
   justify-content:center;
 }
-
 /*extra button settings*/
 .btn-custom-outline {
   --bs-btn-border-color: #412c49;
@@ -161,7 +169,6 @@ body {
   --bs-btn-focus-shadow-color: #412c49;
 }
 
-/* footer */
 footer {
   background-color: #412c49;
 }
@@ -182,7 +189,10 @@ footer {
   padding: 3px;
   margin-top:10px;
 }
-
+.card {
+  outline: transparent
+  border: transparent;
+}
 
 /* MENU PAGE CUSTOM CSS */
 
@@ -204,21 +214,20 @@ footer {
   color: #412c49;
   font-weight:500;
 }
-
 .dropdown-item:active {
   background-color: #412c49;
   color:white;
 }
 
-/*main page*/
 .page-header{
-  color: #412c49;
-  font-size:50px;
+  color: white;
+  font-size:25px;
   font-family: "archivo black";
   display:flex;
   justify-content:center;
-  margin:25px;
 }
+/* main page*/
+
 h2 {
   font-family: "archivo black";
   color: #412c49;
@@ -233,24 +242,25 @@ h3 {
 }
 #menu-hero p{
   font-family:"figtree";
-  color: #412c49;
-  font-size: 20px;
+  color: white;
+  font-size: 15px;
   display:flex;
   justify-content:center;
+  margin: 5px;
 }
 #doordash-btn {
   font-family: "figtree";
-  font-size: 20px;
+  font-size: 15px;
   color:white;
   background-color: #412c49;
-  margin-top:10px;
+  margin-top:5px;
+  margin-bottom:0px;
   }
 #doordash-btn:hover {
   background-color: #e2cee8;
   color: #412c49;
   font-weight:bold;
 }
-
 /*food sections*/
 .badge {
   background-color: #412c49;
@@ -268,6 +278,42 @@ h3 {
   color: #9c7da4;
   font-size:15px;
 }
+
+/*DESKTOP VIEW*/
+@media (min-width: 768px) {
+.page-header{
+  color: white;
+  font-size:60px;
+  font-family: "archivo black";
+  display:flex;
+  justify-content:center;
+  margin:5px;
+}
+  #menu-hero p{
+  font-family:"figtree";
+  color: white;
+  font-size: 20px;
+  display:flex;
+  justify-content:center;
+  margin: 25px;
+}
+#doordash-btn {
+  font-family: "figtree";
+  font-size: 20px;
+  color:white;
+  background-color: #412c49;
+  margin-top:5px;
+  margin-bottom:40px;
+  }
+#doordash-btn:hover {
+  background-color: #e2cee8;
+  color: #412c49;
+  font-weight:bold;
+}
+
+
+}
+
 
 /* ABOUT PAGE CUSTOM CSS*/
 
@@ -301,6 +347,7 @@ h3 {
 .image {
   outline: 2px solid white;
 }
+
 
 /*CONTACT PAGE CUSTOM CSS*/
 
